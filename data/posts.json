@@ -1,0 +1,73 @@
+[
+    {
+      "id": "p001",
+      "userId": "u001",
+      "title": "First Post",
+      "content": "This is the first sample post.",
+      "isPublished": true
+    },
+    {
+      "id": "p002",
+      "userId": "u002",
+      "title": "Daily Update",
+      "content": "Here is today's update on the system.",
+      "isPublished": false
+    },
+    {
+      "id": "p003",
+      "userId": "u003",
+      "title": "Feature Announcement",
+      "content": "We have added new features to the platform.",
+      "isPublished": true
+    },
+    {
+      "id": "p004",
+      "userId": "u004",
+      "title": "Weekly Summary",
+      "content": "This week we achieved several milestones.",
+      "isPublished": true
+    },
+    {
+      "id": "p005",
+      "userId": "u005",
+      "title": "Maintenance Notice",
+      "content": "Scheduled maintenance is planned for tomorrow.",
+      "isPublished": false
+    },
+    {
+      "id": "p006",
+      "userId": "u006",
+      "title": "User Tips",
+      "content": "Here are some helpful tips for new users.",
+      "isPublished": true
+    },
+    {
+      "id": "p007",
+      "userId": "u007",
+      "title": "Bug Report",
+      "content": "A minor bug has been detected and is being fixed.",
+      "isPublished": false
+    },
+    {
+      "id": "p008",
+      "userId": "u008",
+      "title": "New Module Released",
+      "content": "A new module has just been released for testing.",
+      "isPublished": true
+    },
+    {
+      "id": "p009",
+      "userId": "u009",
+      "title": "Admin Message",
+      "content": "Please follow the community guidelines.",
+      "isPublished": true
+    },
+    {
+      "id": "p010",
+      "userId": "u010",
+      "title": "Event Reminder",
+      "content": "Don't forget about the upcoming event next week.",
+      "isPublished": false
+    }
+]
+
